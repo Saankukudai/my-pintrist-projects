@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <title>my-projct</title>
+    <style>
+        :root {
+            --card_width: 250px;
+            --card_border-radius: 16px;
+            --row_increment: 10px;
+            --card_small: 26;
+            --card_medium: 38;
+            --card_large: 45;
+
+            --bg-color:  #E7F6F2;
+            --second-bg-color: #A5C9CA;
+            --text-color: #395B64;
+            --main-color:#2C3333;
+        }
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg-color);
+        }
+        .pin_container {
+            margin: 0;
+            padding: 0;
+            width: 98%;
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            display: grid;
+            grid-template-columns: repeat(auto-fill, var(--card_width));
+            grid-auto-rows: var(--row_increment);
+            justify-content: space-between;
+            background-color: var(--second-bg-color);
+        }
+        .card {
+            padding: 0;
+            margin: 15px 10px;
+            border-radius: var(--card_border-radius);
+            background-color: var(--main-color);
+        }
+        .card_small {
+            grid-row-end: span var(--card_small);
+        }
+        .card_medium {
+            grid-row-end: span var(--card_medium);
+        }
+        .card_large {
+            grid-row-end: span var(--card_large);
+        }
+    </style>
+</head>
+<body>
+  <div class="pin_container">
+    <div class="card card_small">
+        <img src="assets/portofolio.jpeg"
+             alt="img" width="100%" height="100%"
+             onclick="location.href='https://saankukudai.github.io/portfolio2025/'">
+    </div>
+    <div class="card card_medium">
+        <img src="assets/cake.jpeg"
+             alt="img" width="100%" height="100%"
+             onclick="location.href='https://saankukudai.github.io/Cake-card/'">
+    </div>
+    <div class="card card_large">
+        <img src="assets/EN.jpeg"
+             alt="img" width="100%" height="100%"
+             onclick="location.href='https://saankukudai.github.io/translation/'">
+    </div>
+    <div class="card card_small">
+        <img src="assets/feld%20pag.jpg"
+             alt="img" width="100%" height="100%"
+             onclick="location.href='https://saankukudai.github.io/bad-pag/'"></div>
+    <div class="card card_medium">
+        <img src="assets/gym.jpg"
+             alt="img" width="100%" height="100%"
+             onclick="location.href='https://saankukudai.github.io/3ak/'"></div>
+    <div class="card card_large">
+        <img src="assets/HBDlong.jpeg"
+             alt="img" width="100%" height="100%"
+             onclick="location.href='https://saankukudai.github.io/HBD-sis-_-/'"></div>
+    <div class="card card_small">
+        <img src="assets/home.jpeg"
+             alt="img" width="100%" height="100%"
+             onclick="location.href='https://saankukudai.github.io/mune-test/#'"></div>
+    <div class="card card_medium">
+        <img src="assets/mario.jpg"
+             alt="img" width="100%" height="100%"
+             onclick="location.href='https://saankukudai.github.io/mario-pag/'"></div>
+    <div class="card card_large">
+        <img src="assets/HBDmini.jpg"
+             alt="img" width="100%" height="100%"
+             onclick="location.href='https://saankukudai.github.io/HBD-sis-_-/'"></div>
+    <div class="card card_small">
+        <img src="assets/protin.jpeg"
+             alt="img" width="100%" height="100%"
+             onclick="location.href='https://saankukudai.github.io/protein-powder/'"></div>
+    <div class="card card_medium">
+        <img src="assets/stor.jpeg"
+             alt="img" width="100%" height="100%"
+             onclick="location.href='https://saankukudai.github.io/Graduation-project-2024/'"></div>
+    <div class="card card_large">
+        <img src="assets/tslsl.jpg"
+             alt="img" width="100%" height="100%"
+             onclick="location.href='https://saankukudai.github.io/Sequenceing/'"></div>
+    <div class="card card_small">
+        <img src="assets/tslsl2.jpg"
+             alt="img" width="100%" height="100%"
+             onclick="location.href='https://saankukudai.github.io/swinging/'"></div>
+    <div class="card card_medium">
+        <img src="assets/wite-map.jpg"
+             alt="img" width="100%" height="100%"
+             onclick="location.href='https://saankukudai.github.io/Information-map/'">
+    </div>
+      <div class="card card_large">
+          <img src="assets/pintrist.jpg"
+               alt="img" width="100%" height="100%"
+               onclick="location.href='#######'">
+      </div>
+    <div class="card card_small">
+        <img src="assets/guns.jpeg"
+             alt="img" width="100%" height="100%"
+             onclick="location.href='https://saankukudai.github.io/Code-The-World-guns/'">
+    </div>
+
+
+
+
+
+
+
+<!--    <div class="card card_medium">-->
+<!--        <img src="assets/img%20(1).jpeg" alt="img" width="100%" height="100%"></div>-->
+<!--    <div class="card card_large">-->
+<!--        <img src="assets/img%20(1).jpeg" alt="img" width="100%" height="100%"></div>-->
+<!--    <div class="card card_small">-->
+<!--        <img src="assets/img%20(1).jpeg" alt="img" width="100%" height="100%"></div>-->
+<!--    <div class="card card_medium">-->
+<!--        <img src="assets/img%20(1).jpeg" alt="img" width="100%" height="100%"></div>-->
+<!--    <div class="card card_large">-->
+<!--        <img src="assets/img%20(1).jpeg" alt="img" width="100%" height="100%"></div>-->
+<!--    <div class="card card_small">-->
+<!--        <img src="assets/img%20(1).jpeg" alt="img" width="100%" height="100%"></div>-->
+<!--    <div class="card card_medium">-->
+<!--        <img src="assets/img%20(1).jpeg" alt="img" width="100%" height="100%"></div>-->
+<!--    <div class="card card_large">-->
+<!--        <img src="assets/img%20(1).jpeg" alt="img" width="100%" height="100%"></div>-->
+<!--    <div class="card card_small">-->
+<!--        <img src="assets/img%20(1).jpeg" alt="img" width="100%" height="100%"></div>-->
+<!--    <div class="card card_medium"></div>-->
+<!--    <div class="card card_large"></div>-->
+<!--    <div class="card card_small"></div>-->
+<!--    <div class="card card_medium"></div>-->
+<!--    <div class="card card_large"></div>-->
+  </div>
+</body>
+</html>
